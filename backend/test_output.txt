@@ -1,0 +1,103 @@
+
+==================================================
+ZAPYTANIE: Czym różni się pył PM2.5 od PM10?
+==================================================
+METODA WYSZUKIWANIA: keywords
+ŹRÓDŁA: ['Czym różni się PM2.5 od PM10 i jak wnikają do płuc?', 'Kopciuch — czym jest i dlaczego niszczy powietrze?']
+ODPOWIEDŹ:
+**Pył PM2.5 vs PM10 - co jest różnica?**
+
+Różnicą między pyłem PM2.5 a PM10 jest średnica aerodynamiczna cząstek. Pył PM10 zawiera cząstki o średnicy poniżej 10 mikrometrów (µm), które zatrzymują się głównie w górnych drogach oddechowych: nosie, gardle i tchawicy. Pył PM2.5 zawiera cząstki o średnicy poniżej 2,5 µm, które są pięciokrotnie drobniejsze niż PM10. Te małe cząstki swobodnie wnikają do oskrzeli, pęcherzyków płucnych i nawet przenikają przez ścianki naczyń krwionośnych, trafiając bezpośrednio do krwiobiegu.
+
+**Dlaczego PM2.5 jest bardziej niebezpieczne?**
+
+Z powodu małej średnicy, cząstki PM2.5 są bardziej niebezpieczne dla zdrowia niż PM10. Mogą powodować poważne problemy z oddychaniem, a nawet prowadzić do chorób sercowo-naczyniowych. Badacze z Berkeley Earth obliczyli, że ekspozycja na 22 µg/m³ PM2.5 przez dobę jest zdrowotnie równoważna wypaleniu jednego papierosa.
+
+**Jakie są źródła PM2.5?**
+
+Główne źródła PM2.5 w polskich miastach to:
+
+* Piece węglowe i drewniane (tzw. kopciuchy)
+* Ruch samochodowy
+* Przemysł
+
+**Czy znasz odpowiedź na to pytanie?**
+
+Tak, znalazłem odpowiedź w bazie wiedzy Smog Atlas.
+==================================================
+
+==================================================
+ZAPYTANIE: Ile dotacji dostanę z programu czyste powietrze?
+==================================================
+METODA WYSZUKIWANIA: keywords
+ŹRÓDŁA: ['Program Czyste Powietrze 2026 — jak dostać nawet 135 000 zł?', 'Fotowoltaika a smog — jak panele słoneczne poprawiają jakość powietrza']
+ODPOWIEDŹ:
+Z programu "Czyste Powietrze" możesz otrzymać różne kwoty dotacji, w zależności od Twojego dochodu oraz zakresu planowanej inwestycji. Oto szczegóły dotyczące poziomów dofinansowania:
+
+### Poziomy dofinansowania (2026)
+
+1. **Podstawowy poziom**
+   - **Dochód roczny (1-os.)**: do 135 000 zł
+   - **Dofinansowanie**: do 40% kosztów
+
+2. **Podwyższony poziom**
+   - **Dochód roczny (na os. w rodzinie)**: do 1 344 zł/mc
+   - **Dofinansowanie**: do 70% kosztów
+
+3. **Najwyższy poziom**
+   - **Dochód roczny (na os. w rodzinie)**: do 900 zł/mc
+   - **Dofinansowanie**: do 100% kosztów
+
+### Maksymalna kwota dofinansowania
+- **135 000 zł** — dla najwyższego poziomu wsparcia przy kompleksowej termomodernizacji.
+- Dodatkowo, można uzyskać 1 200 zł na audyt energetyczny (poza głównym limitem).
+
+### Co obejmuje dofinansowanie?
+Dofinansowanie można uzyskać na:
+- Nowe źródła ciepła (np. pompy ciepła, kotły gazowe)
+- Termomodernizację budynku (np. ocieplenie, wymiana okien)
+- Instalacje fotowoltaiczne (z pompą ciepła)
+
+Aby uzyskać więcej informacji lub złożyć wniosek, możesz odwiedzić stronę [czystepowietrze.gov.pl](https://czystepowietrze.gov.pl) lub skontaktować się z lokalnym urzędem gminy.
+==================================================
+
+==================================================
+ZAPYTANIE: Jak leży Nowy Sącz i czym jest inwersja termiczna?
+==================================================
+METODA WYSZUKIWANIA: keywords
+ŹRÓDŁA: ['Sezon grzewczy a smog — skąd biorą się zimowe przekroczenia PM2.5?', 'Termomodernizacja domu — mniej ciepłej = mniej smogu']
+ODPOWIEDŹ:
+Nowy Sącz to miasto położone w Małopolsce, w kotlinie, co sprawia, że jest szczególnie narażone na problemy związane ze smogiem, zwłaszcza w sezonie grzewczym. 
+
+### Czym jest inwersja termiczna?
+
+Inwersja termiczna to zjawisko meteorologiczne, które występuje, gdy temperatura powietrza wzrasta wraz z wysokością, co jest odwrotnością normalnego rozkładu temperatury (gdzie temperatura spada z wysokością). W kontekście smogu, inwersja termiczna ma kilka istotnych skutków:
+
+- **Zatrzymywanie zanieczyszczeń**: Zimna warstwa powietrza zalega blisko ziemi, a cieplejsza warstwa znajduje się powyżej. To stwarza "pokrywkę", pod którą zanieczyszczenia (np. pyły z pieców) nie mają możliwości ucieczki w górę.
+- **Warunki sprzyjające smogowi**: W połączeniu z bezwietrzną pogodą, mroźnymi porankami i brakiem opadów, inwersja prowadzi do nagromadzenia zanieczyszczeń w powietrzu, co skutkuje wysokimi stężeniami PM2.5.
+
+W Nowym Sączu, zjawisko to przyczynia się do poważnych problemów ze smogiem, zwłaszcza w okresie grzewczym.
+==================================================
+
+==================================================
+ZAPYTANIE: Jakie są alternatywne źródła energii na ogrzanie domu?
+==================================================
+METODA WYSZUKIWANIA: keywords
+ŹRÓDŁA: ['Normy PM2.5 i PM10 — co oznaczają dla twojego zdrowia?', 'Oczyszczacz powietrza HEPA — jak wybrać ochronę przed PM2.5?']
+ODPOWIEDŹ:
+**Alternatywne źródła energii na ogrzanie domu:**
+
+Dobór odpowiedniego źródła energii na ogrzanie domu zależy od indywidualnych potrzeb i warunków lokalnych. Poniżej przedstawiam kilka popularnych i ekologicznych opcji:
+
+* **Słoneczne źródła energii (Fotowoltaika)**: instalacja paneli słonecznych na dachu domu, które konwertują światło słoneczne w energię elektryczną. Można ją wykorzystać do ogrzewania wody, ogrzewania domu lub do zasilania urządzeń.
+* **Wiatrowe źródła energii**: windy wiatrowe, które konwertują energię wiatru w energię elektryczną. Można je zainstalować na działkach lub w okolicy.
+* **Biomasa**: spalanie drewna lub innych biomateriałów, które są odnawialnymi źródłami energii. Można je wykorzystać do ogrzewania domu lub do produkcji energii elektrycznej.
+* **Gaz ziemny**: gaz ziemny jest odnawialnym źródłem energii, który może być wykorzystany do ogrzewania domu lub do produkcji energii elektrycznej.
+* **Elektryczne ogrzewanie**: ogrzewanie domu za pomocą elektrycznych grzejników lub podłogowych ogrzewaczy. Można je wykorzystać w połączeniu z odnawialnymi źródłami energii, takimi jak słoneczne źródła energii lub wiatrowe źródła energii.
+
+**Zalecenia:**
+
+* Przed wyborem źródła energii, należy dokładnie przestudiować warunki lokalne i indywidualne potrzeby.
+* Należy również rozważyć koszty inwestycji i koszty eksploatacji.
+* Warto również rozważyć możliwość połączenia kilku źródeł energii, aby uzyskać bardziej efektywną i ekologiczną rozwiązanie.
+==================================================

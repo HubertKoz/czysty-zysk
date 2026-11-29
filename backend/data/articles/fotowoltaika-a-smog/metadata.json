@@ -1,0 +1,29 @@
+{
+  "title": "Fotowoltaika a smog — jak panele słoneczne poprawiają jakość powietrza",
+  "category": "technologie-grzewcze",
+  "difficulty": "sredni",
+  "read_time": 5,
+  "coins": 65,
+  "summary": "Fotowoltaika nie emituje żadnych spalin ani pyłów podczas pracy. W połączeniu z pompą ciepła tworzy system zeroemisyjnego ogrzewania. Sprawdź, jak PV wpływa na jakość powietrza i jakie dofinansowania są dostępne.",
+  "keywords": ["fotowoltaika smog", "panele słoneczne PM2.5", "OZE emisja", "Czyste Powietrze fotowoltaika", "pompa ciepła PV", "zeroemisyjne ogrzewanie", "redukcja CO2"],
+  "quiz_fallback": [
+    {
+      "question": "O ile smog z elektrowni węglowych obniża wydajność instalacji fotowoltaicznych w Polsce?",
+      "options": ["O 1%", "O 5,8%", "O 20%", "Nie ma wpływu"],
+      "correct": 1,
+      "explanation": "Badania wykazały, że aerozole i pyły z elektrowni węglowych obniżają roczną produkcję energii z fotowoltaiki o ok. 5,8%."
+    },
+    {
+      "question": "Ile CO₂ rocznie oszczędza instalacja fotowoltaiczna 10 kWp zastępująca węgiel?",
+      "options": ["100–500 kg", "1–2 tony", "6–8 ton", "Ponad 20 ton"],
+      "correct": 2,
+      "explanation": "Instalacja 10 kWp produkuje ok. 9 500 kWh rocznie, co przy zastąpieniu energii z węgla oznacza redukcję emisji CO₂ o 6–8 ton."
+    },
+    {
+      "question": "Jaki procent mocy wytwórczej w Polsce stanowiły OZE na koniec 2025 roku?",
+      "options": ["20%", "35%", "49%", "75%"],
+      "correct": 2,
+      "explanation": "Na koniec 2025 roku prawie połowa (49%) całkowitej mocy wytwórczej w Polsce pochodzi z odnawialnych źródeł energii."
+    }
+  ]
+}

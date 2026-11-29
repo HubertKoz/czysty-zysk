@@ -1,0 +1,29 @@
+{
+  "title": "Ecodriving — jak jeździć samochodem, żeby mniej truć?",
+  "category": "ciekawostki-naukowe",
+  "difficulty": "latwy",
+  "read_time": 5,
+  "coins": 55,
+  "summary": "Zmiana stylu jazdy samochodem może zmniejszyć zużycie paliwa o 25% i znacząco ograniczyć emisję PM2.5. Poznaj 7 zasad ecodrivingu, które możesz wdrożyć od razu.",
+  "keywords": ["ecodriving", "ekojazda", "emisja PM2.5 samochód", "oszczędne prowadzenie", "redukcja spalin", "płynna jazda", "hamowanie a smog"],
+  "quiz_fallback": [
+    {
+      "question": "O ile może zmniejszyć spalanie paliwa wzorcowy ecodriving?",
+      "options": ["O 1–2%", "O 8–25%", "O 50%", "Nie zmniejsza"],
+      "correct": 1,
+      "explanation": "Kierowcy stosujący zasady ecodrivingu mogą zredukować zużycie paliwa o 8–25%, co bezpośrednio obniża emisję PM2.5 i CO₂."
+    },
+    {
+      "question": "Dlaczego gwałtowne hamowanie jest złe dla jakości powietrza?",
+      "options": ["Nie ma żadnego wpływu", "Zużywa więcej paliwa", "Ściera okładziny hamulcowe i tworzy pył PM", "Niszczy silnik"],
+      "correct": 2,
+      "explanation": "Każde gwałtowne hamowanie ściera okładziny hamulcowe, tworząc drobny pył PM zawierający metale ciężkie."
+    },
+    {
+      "question": "O ile klimatyzacja samochodowa zwiększa spalanie paliwa?",
+      "options": ["O 0–1%", "O 5–15%", "O 30%", "Nie wpływa na spalanie"],
+      "correct": 1,
+      "explanation": "Klimatyzacja może zwiększyć spalanie paliwa o 5–15%, co przekłada się na proporcjonalnie więcej emisji PM2.5 i CO₂."
+    }
+  ]
+}

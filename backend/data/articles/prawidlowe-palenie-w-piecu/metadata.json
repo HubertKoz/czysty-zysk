@@ -1,0 +1,29 @@
+{
+  "title": "Jak prawidłowo palić w piecu, żeby nie dymić?",
+  "category": "technologie-grzewcze",
+  "difficulty": "latwy",
+  "read_time": 5,
+  "coins": 60,
+  "summary": "Dym z komina to stracone pieniądze i trucizna dla sąsiadów. Poznaj metodę rozpalania od góry i inne techniki, które mogą zmniejszyć emisję PM2.5 nawet o 80%.",
+  "keywords": ["palenie w piecu", "metoda od góry", "top-down", "wilgotność drewna", "emisja PM2.5", "rozpalanie", "ekogroszek", "smog"],
+  "quiz_fallback": [
+    {
+      "question": "O ile może zmniejszyć emisję PM2.5 metoda rozpalania od góry (top-down)?",
+      "options": ["10–20%", "30–40%", "60–80%", "90–99%"],
+      "correct": 2,
+      "explanation": "Metoda top-down może zredukować emisję PM2.5 o 60–80% w porównaniu z tradycyjnym rozpalaniem od dołu."
+    },
+    {
+      "question": "Jaka maksymalna wilgotność drewna jest akceptowalna dla czystego spalania?",
+      "options": ["10%", "20%", "30%", "40%"],
+      "correct": 1,
+      "explanation": "Drewno powinno mieć wilgotność poniżej 20%. Świeże drewno (>40%) emituje wielokrotnie więcej PM2.5 niż suche."
+    },
+    {
+      "question": "Co oznacza czarny dym z komina?",
+      "options": ["Dobra jakość spalania", "Niespalone paliwo uciekające do atmosfery", "Zbyt wysoką temperaturę", "Prawidłowe spalanie drewna liściastego"],
+      "correct": 1,
+      "explanation": "Czarny dym to niespalone paliwo — oznacza niekompletne spalanie w niskiej temperaturze i dużą emisję PM2.5."
+    }
+  ]
+}

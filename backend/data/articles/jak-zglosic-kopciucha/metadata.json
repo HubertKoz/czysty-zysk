@@ -1,0 +1,29 @@
+{
+  "title": "Jak zgłosić kopciucha sąsiada? Przewodnik po interwencji antysmogowej",
+  "category": "finanse-i-dotacje",
+  "difficulty": "latwy",
+  "read_time": 5,
+  "coins": 60,
+  "summary": "Masz prawo zgłosić dymiący piec sąsiada. Dowiedz się, kto kontroluje palenie w piecach, jak przygotować zgłoszenie i jakie przepisy antysmogowe obowiązują w Małopolsce.",
+  "keywords": ["zgłoszenie kopciucha", "kontrola pieca straż miejska", "uchwała antysmogowa Małopolska", "interwencja smog", "Smog Alert aplikacja", "palenie śmieci zgłoszenie", "zakaz kopciuchów 2023"],
+  "quiz_fallback": [
+    {
+      "question": "Kto w Polsce ma prawo do kontroli paleniska i pobierania próbek popiołu?",
+      "options": ["Tylko policja", "Straż miejska i Inspekcja Ochrony Środowiska", "Tylko sąd", "Każdy obywatel"],
+      "correct": 1,
+      "explanation": "Straż miejska i Inspekcja Ochrony Środowiska mają prawo do kontroli palenisk, pobierania próbek popiołu i nakładania mandatów."
+    },
+    {
+      "question": "Od kiedy w Małopolsce obowiązuje całkowity zakaz użytkowania kopciuchów (pieców bezklasowych)?",
+      "options": ["Od 2020 roku", "Od 2021 roku", "Od 2023 roku", "Zakaz jeszcze nie obowiązuje"],
+      "correct": 2,
+      "explanation": "Uchwała antysmogowa dla Małopolski wprowadziła całkowity zakaz użytkowania pieców bezklasowych od 2023 roku."
+    },
+    {
+      "question": "Jaka jest maksymalna grzywna, którą sąd może nałożyć za palenie wbrew zakazom antysmogowym?",
+      "options": ["500 zł", "1 000 zł", "5 000 zł", "50 000 zł"],
+      "correct": 2,
+      "explanation": "Straż miejska może nałożyć mandat do 500 zł, natomiast sąd na wniosek organów kontrolnych może wymierzyć grzywnę do 5 000 zł."
+    }
+  ]
+}

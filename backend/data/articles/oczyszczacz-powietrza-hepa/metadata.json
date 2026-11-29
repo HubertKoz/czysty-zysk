@@ -1,0 +1,29 @@
+{
+  "title": "Oczyszczacz powietrza HEPA — jak wybrać ochronę przed PM2.5?",
+  "category": "zdrowie",
+  "difficulty": "sredni",
+  "read_time": 6,
+  "coins": 70,
+  "summary": "Filtr HEPA H13 zatrzymuje 99,95% cząstek PM2.5. Dowiedz się, jak wybrać oczyszczacz, co oznacza CADR i kiedy go używać, by naprawdę chronić zdrowie swojej rodziny.",
+  "keywords": ["oczyszczacz powietrza", "filtr HEPA", "PM2.5 ochrona", "CADR oczyszczacz", "smog mieszkanie", "filtracja powietrza", "jakość powietrza wnętrze"],
+  "quiz_fallback": [
+    {
+      "question": "Jaka jest minimalna rekomendowana klasa filtra HEPA dla ochrony przed PM2.5?",
+      "options": ["E10", "E11", "H12", "H13"],
+      "correct": 3,
+      "explanation": "Filtr HEPA klasy H13 zatrzymuje co najmniej 99,95% cząstek o rozmiarze 0,3 µm — to rekomendowany standard dla ochrony przed smogiem."
+    },
+    {
+      "question": "Co oznacza wskaźnik CADR oczyszczacza powietrza?",
+      "options": ["Poziom hałasu urządzenia", "Liczbę filtrów w urządzeniu", "Ilość oczyszczonego powietrza w m³/h", "Klasę energetyczną urządzenia"],
+      "correct": 2,
+      "explanation": "CADR (Clean Air Delivery Rate) to miara ilości oczyszczonego powietrza dostarczanego na godzinę. Dla pokoju 20 m² potrzebujesz CADR ≥ 200 m³/h."
+    },
+    {
+      "question": "Dlaczego sam filtr HEPA bez filtra węglowego jest niewystarczający?",
+      "options": ["Bo filtr HEPA nie zatrzymuje PM2.5", "Bo filtr HEPA nie usuwa gazów i lotnych związków organicznych", "Bo filtr HEPA szybko się zatyka", "Bo filtr HEPA jest za głośny"],
+      "correct": 1,
+      "explanation": "Filtr HEPA usuwa cząstki stałe (PM2.5, pyłki, bakterie), ale nie usunie gazowych zanieczyszczeń jak benzen, formaldehyd czy WWA — do tego potrzebny jest filtr węglowy."
+    }
+  ]
+}

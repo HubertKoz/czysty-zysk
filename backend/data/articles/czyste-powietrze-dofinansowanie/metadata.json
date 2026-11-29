@@ -1,0 +1,29 @@
+{
+  "title": "Program Czyste Powietrze 2026 — jak dostać nawet 135 000 zł?",
+  "category": "finanse-i-dotacje",
+  "difficulty": "sredni",
+  "read_time": 6,
+  "coins": 75,
+  "summary": "Program Czyste Powietrze to największy rządowy program dopłat do wymiany kopciuchów i ocieplenia domów. Sprawdź, ile możesz dostać i jak złożyć wniosek.",
+  "keywords": ["Czyste Powietrze", "dofinansowanie pieca", "dotacja wymiana ogrzewania", "NFOŚiGW", "kopciuch dotacja", "pompa ciepła dofinansowanie", "termomodernizacja dotacja"],
+  "quiz_fallback": [
+    {
+      "question": "Jaka jest maksymalna kwota dofinansowania w programie Czyste Powietrze?",
+      "options": ["30 000 zł", "66 000 zł", "135 000 zł", "200 000 zł"],
+      "correct": 2,
+      "explanation": "Maksymalne dofinansowanie w programie Czyste Powietrze wynosi 135 000 zł dla najwyższego poziomu wsparcia przy kompleksowej termomodernizacji."
+    },
+    {
+      "question": "Kto może ubiegać się o dofinansowanie z programu Czyste Powietrze?",
+      "options": ["Tylko osoby bezrobotne", "Właściciele domów jednorodzinnych z pozwoleniem na budowę przed 2021 r.", "Właściciele mieszkań w blokach", "Tylko firmy budowlane"],
+      "correct": 1,
+      "explanation": "Program jest dostępny dla właścicieli jednorodzinnych domów z pozwoleniem na budowę wydanym przed 31 grudnia 2020 roku."
+    },
+    {
+      "question": "Czym jest prefinansowanie w programie Czyste Powietrze?",
+      "options": ["Pożyczką bankową", "Zaliczką wypłacaną przed realizacją inwestycji", "Zwrotem podatku", "Dotacją unijną"],
+      "correct": 1,
+      "explanation": "Prefinansowanie to zaliczka wypłacana przed realizacją prac, umożliwiająca start inwestycji bez własnego kapitału."
+    }
+  ]
+}

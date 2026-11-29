@@ -1,0 +1,29 @@
+{
+  "title": "Grillowanie i ogniska — letni smog, o którym się nie mówi",
+  "category": "ciekawostki-naukowe",
+  "difficulty": "latwy",
+  "read_time": 5,
+  "coins": 55,
+  "summary": "Grillowanie na węglu drzewnym przez 2–3 godziny wytwarza tyle PM2.5 co kilkadziesiąt km jazdy samochodem. Dowiedz się, jak grillować mniej szkodliwie i dlaczego letni smog też jest problemem.",
+  "keywords": ["grillowanie PM2.5", "ognisko emisja", "węgiel drzewny zanieczyszczenia", "WWA grill", "letni smog", "benzo(a)piren grill", "grill gazowy vs węglowy"],
+  "quiz_fallback": [
+    {
+      "question": "Który rodzaj grilla emituje znacznie mniej PM2.5 niż węglowy?",
+      "options": ["Grill na drewno liściaste", "Grill na brykiety węglowe", "Grill gazowy lub elektryczny", "Grill na węgiel kamienny"],
+      "correct": 2,
+      "explanation": "Grill gazowy i elektryczny emitują kilkakrotnie mniej pyłów PM2.5 niż tradycyjny grill na węgiel drzewny."
+    },
+    {
+      "question": "Co się dzieje gdy tłuszcz kapie na rozżarzony węgiel podczas grillowania?",
+      "options": ["Nic złego", "Wytwarza się para wodna", "Powstają rakotwórcze wielopierścieniowe węglowodory aromatyczne (WWA)", "Zmniejsza się temperatura żaru"],
+      "correct": 2,
+      "explanation": "Kapający tłuszcz powoduje niecałkowite spalanie i wytwarza WWA (wielopierścieniowe węglowodory aromatyczne), w tym rakotwórczy benzo(a)piren."
+    },
+    {
+      "question": "Kiedy grillowanie jest najuciążliwsze dla jakości powietrza w okolicy?",
+      "options": ["W południe przy silnym wietrze", "W spokojne bezwietrzne wieczory", "Podczas deszczu", "Zawsze równie uciążliwe"],
+      "correct": 1,
+      "explanation": "Podczas bezwietrznych wieczorów dym nie rozpraszał się i stęża w najbliższej okolicy, a jednoczesne grillowanie przez wielu sąsiadów sumuje się w lokalny smog."
+    }
+  ]
+}

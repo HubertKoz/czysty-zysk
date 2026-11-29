@@ -1,0 +1,175 @@
+/**
+ * Globalne style dla renderowanego Markdown w ArticleReader.
+ * Zakres: wyłącznie klasa .md-body, nie przebija globali.
+ */
+
+.md-body {
+  color: #c9d1d9;
+  font-size: 14px;
+  line-height: 1.85;
+  font-family: inherit;
+}
+
+/* ── Nagłówki ─────────────────────────────────────────────────────────────── */
+.md-body h1,
+.md-body h2,
+.md-body h3,
+.md-body h4,
+.md-body h5,
+.md-body h6 {
+  color: #e8eaf0;
+  font-weight: 700;
+  margin-top: 1.6em;
+  margin-bottom: 0.5em;
+  line-height: 1.3;
+}
+.md-body h1 { font-size: 1.6em; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 0.3em; }
+.md-body h2 { font-size: 1.3em; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 0.25em; }
+.md-body h3 { font-size: 1.1em; color: #79c0ff; }
+.md-body h4 { font-size: 1em;   color: #a371f7; }
+
+/* ── Akapity i tekst ──────────────────────────────────────────────────────── */
+.md-body p {
+  margin: 0 0 1em;
+}
+.md-body strong {
+  color: #e8eaf0;
+  font-weight: 700;
+}
+.md-body em {
+  color: #adbac7;
+  font-style: italic;
+}
+.md-body del {
+  color: #8b949e;
+  text-decoration: line-through;
+}
+
+/* ── Linki ────────────────────────────────────────────────────────────────── */
+.md-body a {
+  color: #58a6ff;
+  text-decoration: none;
+  border-bottom: 1px solid #58a6ff44;
+  transition: border-color 0.15s;
+}
+.md-body a:hover {
+  border-color: #58a6ff;
+}
+
+/* ── Listy ────────────────────────────────────────────────────────────────── */
+.md-body ul,
+.md-body ol {
+  margin: 0.5em 0 1em;
+  padding-left: 1.6em;
+}
+.md-body li {
+  margin: 0.3em 0;
+}
+.md-body li::marker {
+  color: #3fb950;
+}
+.md-body ol li::marker {
+  color: #58a6ff;
+}
+/* Checkboxy (GFM task list) */
+.md-body input[type="checkbox"] {
+  accent-color: #3fb950;
+  margin-right: 0.4em;
+}
+
+/* ── Kod inline ───────────────────────────────────────────────────────────── */
+.md-body code:not(pre code) {
+  background: rgba(110, 118, 129, 0.15);
+  border: 1px solid rgba(110, 118, 129, 0.25);
+  border-radius: 4px;
+  padding: 0.1em 0.4em;
+  font-size: 0.875em;
+  font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  color: #f0883e;
+}
+
+/* ── Bloki kodu ───────────────────────────────────────────────────────────── */
+.md-body pre {
+  background: rgba(13, 17, 23, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 16px 18px;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+.md-body pre code {
+  font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  font-size: 0.85em;
+  line-height: 1.6;
+  color: #e6edf3;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+/* ── Cytaty ───────────────────────────────────────────────────────────────── */
+.md-body blockquote {
+  border-left: 3px solid #3fb950;
+  background: rgba(63, 185, 80, 0.06);
+  border-radius: 0 6px 6px 0;
+  margin: 1em 0;
+  padding: 10px 16px;
+  color: #adbac7;
+  font-style: italic;
+}
+.md-body blockquote p {
+  margin: 0;
+}
+
+/* ── Tabele (GFM) ─────────────────────────────────────────────────────────── */
+.md-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+  font-size: 0.9em;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.md-body thead {
+  background: rgba(88, 166, 255, 0.08);
+}
+.md-body th {
+  padding: 10px 14px;
+  font-weight: 600;
+  color: #79c0ff;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.md-body td {
+  padding: 9px 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  color: #c9d1d9;
+}
+.md-body tr:last-child td {
+  border-bottom: none;
+}
+.md-body tr:hover td {
+  background: rgba(255,255,255,0.02);
+}
+
+/* ── Separator ────────────────────────────────────────────────────────────── */
+.md-body hr {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  margin: 1.5em 0;
+}
+
+/* ── Obrazki ──────────────────────────────────────────────────────────────── */
+.md-body img {
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.08);
+  margin: 0.5em 0;
+}
+
+/* ── Info / Warning boxy (niestandardowe > [!NOTE] itp.) ─────────────────── */
+.md-body blockquote:has(p strong:first-child) {
+  border-left-color: #e3b341;
+  background: rgba(227, 179, 65, 0.06);
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Kopciuch — czym jest i dlaczego niszczy powietrze?",
+  "category": "technologie-grzewcze",
+  "difficulty": "latwy",
+  "read_time": 4,
+  "coins": 50,
+  "summary": "Kopciuch to stary piec bez klasy emisji, który jest głównym winowajcą smogu w polskich miastach. Dowiedz się, ile zanieczyszczeń produkuje i kiedy musisz go wymienić.",
+  "keywords": ["kopciuch", "piec węglowy", "niska emisja", "PM2.5", "PM10", "zakaz", "wymiana pieca", "smog Małopolska"],
+  "quiz_fallback": [
+    {
+      "question": "Ile pyłu PM10 emituje kopciuch przy spaleniu 1 tony węgla (kocioł zasypowy)?",
+      "options": ["1 kg", "10 kg", "100 kg", "1000 kg"],
+      "correct": 1,
+      "explanation": "Stary kocioł zasypowy emituje ok. 10 kg pyłu PM10 na tonę węgla — kilkadziesiąt razy więcej niż nowoczesny kocioł 5. klasy."
+    },
+    {
+      "question": "Jaki procent pyłów PM2.5 w Małopolsce pochodzi z niskiej emisji palenisk domowych?",
+      "options": ["30%", "50%", "69%", "90%"],
+      "correct": 2,
+      "explanation": "Niska emisja z palenisk domowych odpowiada za aż 69% pyłów PM2.5 w powietrzu województwa małopolskiego."
+    },
+    {
+      "question": "Jaka grzywnę można dostać za użytkowanie kopciucha wbrew zakazowi?",
+      "options": ["500 zł", "1 000 zł", "5 000 zł", "10 000 zł"],
+      "correct": 2,
+      "explanation": "Za użytkowanie kopciucha wbrew przepisom antysmogowym grozi grzywna do 5 000 zł, nakładana wielokrotnie."
+    }
+  ]
+}

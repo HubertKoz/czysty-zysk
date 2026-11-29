@@ -1,0 +1,29 @@
+{
+  "title": "Sezon grzewczy a smog — skąd biorą się zimowe przekroczenia PM2.5?",
+  "category": "ciekawostki-naukowe",
+  "difficulty": "sredni",
+  "read_time": 5,
+  "coins": 60,
+  "summary": "Zimowy smog to efekt połączenia milionów grzejących pieców z inwersją termiczną, która nie pozwala pyłom się rozpraszać. Dowiedz się, kiedy smog jest najgorszy i dlaczego Małopolska bije rekrody w Polsce.",
+  "keywords": ["sezon grzewczy smog", "inwersja termiczna", "PM2.5 zima", "smog Małopolska", "niska emisja zima", "Nowy Sącz smog", "godziny szczytu PM2.5"],
+  "quiz_fallback": [
+    {
+      "question": "Co to jest inwersja termiczna i jak wpływa na smog?",
+      "options": ["Ciepła warstwa powietrza na ziemi, która unosi pyły", "Zimna warstwa przy ziemi tworząca pokrywkę blokującą rozpraszanie pyłów", "Silny wiatr przyspieszający emisję", "Zjawisko letnio-jesienne bez znaczenia dla smogu"],
+      "correct": 1,
+      "explanation": "Inwersja termiczna to sytuacja, gdy zimne powietrze zalega przy ziemi, a ciepłe jest wyżej. Tworzy 'pokrywkę', pod którą pyły z kominów nie mogą uciec i koncentrują się przy ziemi."
+    },
+    {
+      "question": "O której godzinie stężenia PM2.5 są zwykle najwyższe zimą w miastach?",
+      "options": ["W godzinach południowych (12–14)", "W godzinach porannych i wieczornych (6–9 i 17–22)", "W nocy (2–4 w nocy)", "Są równomierne przez całą dobę"],
+      "correct": 1,
+      "explanation": "Szczyty emisji przypadają na poranne rozpalanie pieców (6–9) i wieczorne dogrzewanie (17–22), gdy jednocześnie temperatura spada i wzmacnia się inwersja termiczna."
+    },
+    {
+      "question": "Jakie dobowe stężenie PM2.5 notuje się zimą w Nowym Sączu w rekordowych dniach?",
+      "options": ["25 µg/m³ (norma polska)", "50 µg/m³", "150 µg/m³", "Do 250 µg/m³"],
+      "correct": 3,
+      "explanation": "W rekordowych zimowych dniach w Nowym Sączu stężenia PM2.5 dochodzą do 250 µg/m³ — to 16-krotność normy WHO i odpowiednik wypalenia 11 papierosów dziennie."
+    }
+  ]
+}

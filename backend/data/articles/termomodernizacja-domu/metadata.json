@@ -1,0 +1,29 @@
+{
+  "title": "Termomodernizacja domu — mniej ciepłej = mniej smogu",
+  "category": "technologie-grzewcze",
+  "difficulty": "sredni",
+  "read_time": 6,
+  "coins": 75,
+  "summary": "Dobrze ocieplony dom zużywa 40–70% mniej energii na ogrzewanie, co bezpośrednio przekłada się na mniejszą emisję PM2.5. Poznaj zakres prac, oszczędności i dostępne dofinansowania.",
+  "keywords": ["termomodernizacja", "ocieplenie domu", "izolacja termiczna", "emisja PM2.5 ogrzewanie", "Czyste Powietrze", "straty ciepła", "audyt energetyczny"],
+  "quiz_fallback": [
+    {
+      "question": "O ile dobrze przeprowadzona termomodernizacja może zmniejszyć zużycie energii na ogrzewanie?",
+      "options": ["O 5–10%", "O 15–25%", "O 40–70%", "O 90–100%"],
+      "correct": 2,
+      "explanation": "Kompleksowa termomodernizacja może zmniejszyć zapotrzebowanie na energię grzewczą o 40–70%, co bezpośrednio obniża emisję PM2.5."
+    },
+    {
+      "question": "Ile CO₂ rocznie może zaoszczędzić termomodernizacja jednego domu jednorodzinnego?",
+      "options": ["100–500 kg", "1–2 tony", "3–6 ton", "20–30 ton"],
+      "correct": 2,
+      "explanation": "Dobrze przeprowadzona termomodernizacja redukuje emisję CO₂ o 3–6 ton rocznie na dom — to realny wkład w poprawę klimatu."
+    },
+    {
+      "question": "Przez którą część budynku ucieka najwięcej ciepła (bez termomodernizacji)?",
+      "options": ["Piwnicę", "Ściany zewnętrzne", "Fundament", "Instalację grzewczą"],
+      "correct": 1,
+      "explanation": "Ściany zewnętrzne odpowiadają za 30–40% strat ciepła w typowym nieocieplonym domu z lat 70.–90."
+    }
+  ]
+}

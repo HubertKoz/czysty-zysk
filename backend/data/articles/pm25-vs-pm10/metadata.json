@@ -1,0 +1,29 @@
+{
+  "title": "Czym różni się PM2.5 od PM10 i jak wnikają do płuc?",
+  "category": "zdrowie",
+  "difficulty": "sredni",
+  "read_time": 4,
+  "coins": 50,
+  "summary": "Pył zawieszony to nie jeden rodzaj zanieczyszczenia. Poznaj różnicę między PM2.5 a PM10 i dowiedz się, dlaczego te mniejsze cząstki są groźniejsze.",
+  "keywords": ["PM2.5", "PM10", "pył zawieszony", "zdrowie", "płuca", "różnica", "ekwiwalent papierosowy"],
+  "quiz_fallback": [
+    {
+      "question": "Która frakcja pyłu jest groźniejsza dla zdrowia?",
+      "options": ["PM10", "PM2.5", "Obie są równie groźne", "Żadna — to mity"],
+      "correct": 1,
+      "explanation": "PM2.5 jest groźniejszy, bo wnika głębiej — aż do pęcherzyków płucnych i krwiobiegu."
+    },
+    {
+      "question": "Jaka jest norma WHO dla PM2.5 (roczna)?",
+      "options": ["25 µg/m³", "15 µg/m³", "5 µg/m³", "50 µg/m³"],
+      "correct": 2,
+      "explanation": "WHO obniżyło normę do 5 µg/m³ rocznie w 2021 roku — pięciokrotnie surowiej niż norma UE."
+    },
+    {
+      "question": "Ile papierosów dziennie odpowiada ekspozycji na 44 µg/m³ PM2.5?",
+      "options": ["1 papieros", "2 papierosy", "4 papierosy", "10 papierosów"],
+      "correct": 1,
+      "explanation": "Formuła Berkeley Earth: 22 µg/m³ = 1 papieros/dobę. Zatem 44 µg/m³ = 2 papierosy."
+    }
+  ]
+}

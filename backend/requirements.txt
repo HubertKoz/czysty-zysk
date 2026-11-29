@@ -1,0 +1,24 @@
+# Core
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+
+# HTTP
+httpx>=0.27.0
+
+# Data
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# ── Opcjonalne (zainstaluj jeśli chcesz lepsze modele) ─────────────────────────
+
+# Chronos — foundation model (DUŻE, ~2GB z PyTorch):
+#   pip install chronos-forecasting torch
+# Jeśli nie, app używa ExtraTreesRegressor jako fallbacku.
+
+# PCMCI+ — kauzalna atrybucja źródeł:
+#   pip install tigramite
+# Jeśli nie, app używa korelacji Pearsona jako fallbacku.

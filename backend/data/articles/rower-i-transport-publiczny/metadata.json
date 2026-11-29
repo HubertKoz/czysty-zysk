@@ -1,0 +1,29 @@
+{
+  "title": "Rower i transport publiczny — jak zmiana przyzwyczajeń poprawia jakość powietrza",
+  "category": "ciekawostki-naukowe",
+  "difficulty": "latwy",
+  "read_time": 5,
+  "coins": 55,
+  "summary": "Transport drogowy odpowiada za 20% emisji PM10 w Polsce. Przesiadka z samochodu na rower lub autobus to jedna z największych indywidualnych decyzji dla czystego powietrza. Sprawdź liczby.",
+  "keywords": ["rower smog", "transport publiczny emisja", "PM2.5 transport", "zeroemisyjny transport", "autobus vs samochód emisja", "ekomobilność", "rower zdrowie"],
+  "quiz_fallback": [
+    {
+      "question": "O ile zmniejsza emisję CO₂ na osobę przesiadka z samochodu do autobusu miejskiego?",
+      "options": ["O 20%", "O 50%", "O 85%", "O 100%"],
+      "correct": 2,
+      "explanation": "Przesiadka z samochodu (ok. 171 g CO₂/km) do pełnego autobusu miejskiego (ok. 22 g CO₂/km) oznacza redukcję emisji o ok. 85% na osobę."
+    },
+    {
+      "question": "Ile razy bardziej przyjazny klimatycznie jest rower niż samochód elektryczny (w całym cyklu życia)?",
+      "options": ["2–3 razy", "5 razy", "10–30 razy", "Są porównywalne"],
+      "correct": 2,
+      "explanation": "Rower jest 10–30 razy bardziej przyjazny klimatycznie niż samochód elektryczny, bo do jego produkcji nie potrzeba ciężkich akumulatorów litowych."
+    },
+    {
+      "question": "O ile codzienne 10 km rowerem przez rok zmniejsza emisję PM10 zamiast jazdy samochodem?",
+      "options": ["O 1 kg", "O 18 kg", "O 100 kg", "Nie ma żadnego wpływu"],
+      "correct": 1,
+      "explanation": "Zastępując codzienne 10 km samochodem rowerem, unikasz emisji ok. 18 kg PM10 rocznie — bez liczenia emisji ze ścierania hamulców i opon."
+    }
+  ]
+}

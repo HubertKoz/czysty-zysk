@@ -1,0 +1,29 @@
+{
+  "title": "Twój ślad emisji PM — ile pyłu produkujesz i jak to zmienić?",
+  "category": "ciekawostki-naukowe",
+  "difficulty": "sredni",
+  "read_time": 6,
+  "coins": 75,
+  "summary": "Dom ogrzewany kopciuchem produkuje ok. 40 kg PM10 rocznie — 96% więcej niż po wymianie na nowoczesny kocioł. Oblicz swój ślad emisji i sprawdź, co jest najbardziej opłacalne.",
+  "keywords": ["ślad emisji PM2.5", "kalkulator emisji PM", "indywidualna emisja pyłów", "kopciuch emisja rocznie", "samochód emisja PM", "redukcja emisji priorytety", "co zmienić smog"],
+  "quiz_fallback": [
+    {
+      "question": "Ile kg PM10 emituje kopciuch przy spaleniu 4 ton węgla w sezonie?",
+      "options": ["1 kg", "10 kg", "40 kg", "400 kg"],
+      "correct": 2,
+      "explanation": "Stary kocioł zasypowy emituje ok. 10 kg PM10 na tonę węgla. Przy 4 tonach to 40 kg PM10 — ogromna ilość."
+    },
+    {
+      "question": "Które działanie ma największy wpływ na redukcję emisji PM z ogrzewania?",
+      "options": ["Ecodriving", "Ograniczenie grillowania", "Wymiana kopciucha na nowoczesny kocioł lub pompę ciepła", "Sadzenie drzew"],
+      "correct": 2,
+      "explanation": "Wymiana kopciucha to redukcja emisji PM z ogrzewania o 90–99% — zdecydowanie najskuteczniejsze działanie antysmogowe."
+    },
+    {
+      "question": "Ile razy mniej PM10 emituje kocioł 5. klasy niż stary kocioł zasypowy (kopciuch)?",
+      "options": ["2–3 razy", "5 razy", "30–100 razy", "1000 razy"],
+      "correct": 2,
+      "explanation": "Kocioł 5. klasy emituje ok. 0,1–0,3 kg PM10/tonę vs 10 kg/tonę dla kopciucha — to 30 do 100 razy mniej."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Pompa ciepła — zero emisji PM2.5 w miejscu użytkowania",
+  "category": "technologie-grzewcze",
+  "difficulty": "sredni",
+  "read_time": 6,
+  "coins": 70,
+  "summary": "Pompa ciepła nie spala paliwa i nie emituje żadnych pyłów PM2.5 lokalnie. Porównaj ją z piecem węglowym, poznaj koszty instalacji i dostępne dofinansowania.",
+  "keywords": ["pompa ciepła", "zerowa emisja PM2.5", "ogrzewanie bez smogu", "COP pompa ciepła", "piec węglowy porównanie", "Czyste Powietrze pompa ciepła", "OZE ogrzewanie"],
+  "quiz_fallback": [
+    {
+      "question": "Ile pyłu PM2.5 emituje pompa ciepła podczas pracy?",
+      "options": ["Tyle samo co kocioł gazowy", "Połowę emisji kotła węglowego", "Zero — brak lokalnej emisji pyłów", "Zależy od temperatury"],
+      "correct": 2,
+      "explanation": "Pompa ciepła nie spala paliwa, więc nie emituje żadnych pyłów PM2.5 ani PM10 w miejscu użytkowania."
+    },
+    {
+      "question": "Co oznacza współczynnik COP = 4 dla pompy ciepła?",
+      "options": ["Zużywa 4 kWh prądu na 1 kWh ciepła", "Dostarcza 4 kWh ciepła na 1 kWh zużytego prądu", "Emituje 4 razy mniej CO₂ niż kocioł gazowy", "Pracuje 4 razy ciszej niż inne urządzenia"],
+      "correct": 1,
+      "explanation": "COP = 4 oznacza, że na każdą 1 kWh energii elektrycznej pompa dostarcza 4 kWh ciepła — to bardzo wysoka efektywność."
+    },
+    {
+      "question": "Który typ pompy ciepła jest najtańszy w instalacji?",
+      "options": ["Gruntowa z kolektorami poziomymi", "Gruntowa z odwiertami pionowymi", "Na wodę gruntową", "Powietrzna (air-to-water)"],
+      "correct": 3,
+      "explanation": "Pompa powietrzna jest najtańsza w instalacji, bo nie wymaga kosztownych odwiertów ani pola kolektorów."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Smog a zdrowie dzieci — dlaczego najmłodsi są najbardziej narażeni?",
+  "category": "zdrowie",
+  "difficulty": "sredni",
+  "read_time": 5,
+  "coins": 65,
+  "summary": "Dzieci oddychają szybciej i mają krótsze drogi oddechowe, przez co są biologicznie bardziej narażone na skutki smogu. Poznaj wyniki polskich badań i dowiedz się, jak chronić swoje dziecko.",
+  "keywords": ["smog dzieci", "PM2.5 zdrowie", "astma", "alergia wziewna", "ochrona dzieci smog", "jakość powietrza dzieci", "normy PM2.5"],
+  "quiz_fallback": [
+    {
+      "question": "Dlaczego dzieci są bardziej narażone na smog niż dorośli?",
+      "options": ["Mają gorszy wzrok", "Mają krótsze drogi oddechowe i szybszy oddech", "Częściej chorują na grypę", "Spędzają więcej czasu w domu"],
+      "correct": 1,
+      "explanation": "Krótsze drogi oddechowe, szybszy oddech i rozwijające się organy sprawiają, że dzieci wdychają proporcjonalnie więcej pyłów i są na nie bardziej wrażliwe."
+    },
+    {
+      "question": "O ile wzrasta liczba hospitalizacji dzieci w dniach przekroczeń norm PM2.5?",
+      "options": ["O 1–2%", "O 5%", "O 10–15%", "O 50%"],
+      "correct": 2,
+      "explanation": "Badania wskazują na wzrost hospitalizacji dzieci z powodu chorób układu oddechowego o 10–15% w dniach z wysokim stężeniem PM2.5."
+    },
+    {
+      "question": "Co jest jednym z długoterminowych skutków ekspozycji na PM2.5 w dzieciństwie?",
+      "options": ["Większa pojemność płuc", "Odporność na smog w dorosłości", "Zmniejszona pojemność płuc i wyższe ryzyko astmy", "Brak skutków długoterminowych"],
+      "correct": 2,
+      "explanation": "Dzieci wychowywane w zanieczyszczonym środowisku mają statystycznie mniejszą sprawność oddechową i wyższe ryzyko astmy w dorosłości."
+    }
+  ]
+}

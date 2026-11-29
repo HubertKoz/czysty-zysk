@@ -1,0 +1,29 @@
+{
+  "title": "Samochód a smog — nie tylko spaliny są problemem",
+  "category": "ciekawostki-naukowe",
+  "difficulty": "sredni",
+  "read_time": 5,
+  "coins": 65,
+  "summary": "Większość pyłów PM10 z transportu pochodzi nie ze spalin, lecz ze ścierania hamulców, opon i nawierzchni drogi. Dowiedz się, jak samochód przyczynia się do smogu i co możesz z tym zrobić.",
+  "keywords": ["samochód smog", "emisja niespalinowa", "hamulce PM2.5", "opony PM10", "transport emisja", "ruch drogowy zanieczyszczenia", "NEE"],
+  "quiz_fallback": [
+    {
+      "question": "Jaki procent emisji PM10 z transportu w miastach pochodzi z ścierania hamulców i opon?",
+      "options": ["Mniej niż 10%", "Około 25%", "68–88%", "Prawie 100%"],
+      "correct": 2,
+      "explanation": "Badania z Londynu, Barcelony i Mediolanu pokazują, że 68–88% emisji PM10 z transportu pochodzi z emisji niespalinowej — głównie hamulców i opon."
+    },
+    {
+      "question": "Który element samochodu jest największym źródłem pyłów PM wśród emisji niespalinowych?",
+      "options": ["Silnik", "Hamulce", "Opony", "Układ wydechowy"],
+      "correct": 1,
+      "explanation": "Ścieranie hamulców odpowiada za ponad 40% całkowitej emisji pyłów z transportu drogowego."
+    },
+    {
+      "question": "Co warto zrobić stojąc w korku, żeby ograniczyć wdychanie smogu?",
+      "options": ["Otworzyć okna", "Włączyć recyrkulację powietrza i zamknąć nawiew", "Wyłączyć silnik", "Jechać szybciej"],
+      "correct": 1,
+      "explanation": "Stężenie PM2.5 w korku może być 2–4× wyższe niż poza nim. Recyrkulacja odcina zewnętrzne powietrze i chroni pasażerów."
+    }
+  ]
+}

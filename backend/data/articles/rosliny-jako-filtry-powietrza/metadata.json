@@ -1,0 +1,29 @@
+{
+  "title": "Rośliny jako naturalne filtry powietrza — co nauka mówi o zieleni i PM2.5",
+  "category": "ciekawostki-naukowe",
+  "difficulty": "sredni",
+  "read_time": 6,
+  "coins": 65,
+  "summary": "Rośliny doniczkowe słabo radzą sobie ze smogiem, ale drzewa i krzewy miejskie mają udowodniony wpływ na redukcję PM10 nawet o 40%. Poznaj najskuteczniejsze gatunki i mechanizmy działania zielonej infrastruktury.",
+  "keywords": ["rośliny filtr powietrza", "zieleń miejska PM2.5", "drzewa smog", "absorpcja pyłów liście", "zielona infrastruktura", "szpaler drzew emisja", "bluszcz oczyszczanie"],
+  "quiz_fallback": [
+    {
+      "question": "O ile szpaler drzew wzdłuż ulicy może obniżyć stężenie PM10 za barierą?",
+      "options": ["O 2–5%", "O 10%", "O 20–40%", "O 80%"],
+      "correct": 2,
+      "explanation": "Badania w miastach europejskich wykazują, że szpaler drzew może obniżyć stężenie PM10 po stronie zawietrznej o 20–40%."
+    },
+    {
+      "question": "Ile zanieczyszczeń może pochłonąć jedno drzewo rocznie?",
+      "options": ["200 g", "1 kg", "4 kg", "40 kg"],
+      "correct": 2,
+      "explanation": "Jedno drzewo pochłania nawet 4 kg zanieczyszczeń rocznie, w tym do 1400 g pyłów zawieszonych — choć wartości mocno zależą od gatunku."
+    },
+    {
+      "question": "Który gatunek drzewa jest szczególnie skuteczny w pochłanianiu pyłów dzięki chropowatym liściom?",
+      "options": ["Topola", "Lipa drobnolistna", "Wierzba", "Sosna"],
+      "correct": 1,
+      "explanation": "Lipa drobnolistna ma chropowate liście z naturalnymi mikrostrukturami, które bardzo skutecznie zatrzymują cząstki PM2.5 i PM10."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Dlaczego nie wolno palić śmieci w piecu?",
+  "category": "zdrowie",
+  "difficulty": "latwy",
+  "read_time": 5,
+  "coins": 70,
+  "summary": "Palenie śmieci w domowym piecu emituje 700 razy więcej dioksyn niż profesjonalna spalarnia. Dowiedz się, jakie trucizny powstają i jakie grożą za to konsekwencje prawne.",
+  "keywords": ["palenie śmieci piec", "dioksyny", "PM2.5 śmieci", "zakaz palenia odpadów", "smog niska emisja", "benzo(a)piren", "tworzywa sztuczne piec"],
+  "quiz_fallback": [
+    {
+      "question": "Ile razy więcej dioksyn emituje domowy piec niż profesjonalna spalarnia odpadów?",
+      "options": ["2 razy", "10 razy", "100 razy", "700 razy"],
+      "correct": 3,
+      "explanation": "Domowy piec w temperaturze 200–600°C emituje 700 razy więcej dioksyn niż profesjonalna spalarnia pracująca w 1200°C z oczyszczaniem spalin."
+    },
+    {
+      "question": "Co powstaje podczas spalania plastikowych toreb i PCV w piecu?",
+      "options": ["Tylko para wodna i CO₂", "Dioksyny i furany", "Czysty węgiel", "Sole mineralne"],
+      "correct": 1,
+      "explanation": "Spalanie tworzyw sztucznych zawierających chlor wytwarza dioksyny i furany — jedne z najbardziej toksycznych substancji znanych chemii."
+    },
+    {
+      "question": "Jaka grzywna grozi za palenie śmieci w piecu?",
+      "options": ["Do 500 zł", "Do 1 000 zł", "Do 5 000 zł", "Do 50 000 zł"],
+      "correct": 2,
+      "explanation": "Palenie odpadami jest wykroczeniem karanym grzywną do 5 000 zł. Straż miejska może pobierać próbki popiołu do analizy."
+    }
+  ]
+}

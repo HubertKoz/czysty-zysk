@@ -1,0 +1,29 @@
+{
+  "title": "Normy PM2.5 i PM10 — co oznaczają dla twojego zdrowia?",
+  "category": "zdrowie",
+  "difficulty": "sredni",
+  "read_time": 6,
+  "coins": 70,
+  "summary": "Normy WHO dla PM2.5 wynoszą zaledwie 5 µg/m³ rocznie — kilkakrotnie mniej niż normy polskie. Dowiedz się, co oznaczają te liczby dla zdrowia i jak przekonwertować stężenia na ekwiwalent papierosowy.",
+  "keywords": ["normy PM2.5", "normy PM10", "WHO jakość powietrza", "AQI indeks", "ekwiwalent papierosowy", "zdrowie smog", "stężenie PM2.5 ryzyko"],
+  "quiz_fallback": [
+    {
+      "question": "Jaka jest norma roczna WHO dla PM2.5 po aktualizacji z 2021 roku?",
+      "options": ["25 µg/m³", "10 µg/m³", "5 µg/m³", "15 µg/m³"],
+      "correct": 2,
+      "explanation": "WHO w 2021 roku zaostrzyło normę roczną PM2.5 do 5 µg/m³ — 5-krotnie surowiej niż obecna norma UE wynosząca 25 µg/m³."
+    },
+    {
+      "question": "Ile papierosów dziennie odpowiada ekspozycji na 110 µg/m³ PM2.5 (zła jakość powietrza)?",
+      "options": ["Pół papierosa", "1 papieros", "5 papierosów", "20 papierosów"],
+      "correct": 2,
+      "explanation": "Wg kalkulatora Berkeley Earth: 22 µg/m³ = 1 papieros. Przy 110 µg/m³ to ok. 5 papierosów dziennie — nawet jeśli nigdy nie paliłeś."
+    },
+    {
+      "question": "O ile wzrasta ryzyko nowotworu płuc przy każdym wzroście PM2.5 o 10 µg/m³?",
+      "options": ["O 2%", "O 10%", "O 36%", "O 100%"],
+      "correct": 2,
+      "explanation": "Badania epidemiologiczne wykazują wzrost ryzyka nowotworów płuc o ok. 36% przy długotrwałej ekspozycji na o 10 µg/m³ wyższe stężenie PM2.5."
+    }
+  ]
+}
