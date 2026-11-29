@@ -9,10 +9,6 @@ import {
 
 const ProfileContext = createContext(null)
 
-function asArray(value) {
-  return Array.isArray(value) ? value : []
-}
-
 export function ProfileProvider({ children }) {
   const [profile, setProfile]             = useState(null)
   const [leaderboard, setLeaderboard]     = useState(null)
@@ -26,13 +22,7 @@ export function ProfileProvider({ children }) {
         getLeaderboard(SESSION_ID),
         getCommunityStats(),
       ])
-      const profileData = prof.data ?? {}
-      setProfile({
-        ...profileData,
-        completed_articles: asArray(profileData.completed_articles),
-        transactions: asArray(profileData.transactions),
-        achievements: asArray(profileData.achievements),
-      })
+      setProfile(prof.data)
       setLeaderboard(lb.data)
       setCommunityStats(cs.data)
     } catch (e) {

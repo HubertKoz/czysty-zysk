@@ -104,7 +104,7 @@ export default function EkoAsystentChat() {
   const [isOpen, setIsOpen] = useState(false)
   const [messages, setMessages] = useState([{
     id: 'welcome', sender: 'assistant',
-    text: 'Cześć! Jestem Twoim wirtualnym Eko-Asystentem Czysty Zysk. Z chęcią odpowiem na Twoje pytania o stan powietrza, dotacje Czyste Powietrze, inwersję termiczną czy zdrowie. O co chciałbyś zapytać?',
+    text: 'Cześć! Jestem Twoim wirtualnym Eko-Asystentem Smog Atlas. Z chęcią odpowiem na Twoje pytania o stan powietrza, dotacje Czyste Powietrze, inwersję termiczną czy zdrowie. O co chciałbyś zapytać?',
     timestamp: new Date().toISOString(),
   }])
   const [inputValue, setInputValue] = useState('')

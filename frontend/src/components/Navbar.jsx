@@ -43,7 +43,7 @@ export default function Navbar({ pm25 = null }) {
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginRight: 32 }}>
           <Wind size={22} color="#58a6ff" />
           <span style={{ fontWeight: 700, fontSize: 16, color: '#e8eaf0', letterSpacing: '0.03em' }}>
-            Czysty<span style={{ color: '#58a6ff' }}>Zysk</span>
+            Smog<span style={{ color: '#58a6ff' }}>Atlas</span>
           </span>
         </div>
 

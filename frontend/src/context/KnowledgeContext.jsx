@@ -11,10 +11,6 @@ import { useProfileContext } from './ProfileContext.jsx'
 
 const KnowledgeContext = createContext(null)
 
-function asArray(value) {
-  return Array.isArray(value) ? value : []
-}
-
 export function KnowledgeProvider({ children }) {
   const { reload: reloadProfile } = useProfileContext()
 
@@ -38,10 +34,8 @@ export function KnowledgeProvider({ children }) {
         getKnowledgeArticles(),
         getKnowledgeCategories(),
       ])
-      const articlesData = asArray(arts.data)
-      const categoriesData = asArray(cats.data)
-      setArticles(articlesData)
-      setCategories([{ id: 'all', label: 'Wszystkie' }, ...categoriesData])
+      setArticles(arts.data ?? [])
+      setCategories([{ id: 'all', label: 'Wszystkie' }, ...(cats.data ?? [])])
     } catch (e) {
       console.error('Failed to load articles/categories', e)
     } finally {
